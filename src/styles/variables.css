@@ -1,0 +1,50 @@
+:root {
+  /* =========================================
+     THEME CONFIGURATION
+     Edit these HSL values to change the brand
+     ========================================= */
+  /* Colors - HSL for easy opacity manipulation */
+  --hue-primary: 250;
+  /* Deep Purple/Blue */
+  --hue-secondary: 320;
+  /* Hot Pink/Magenta */
+  --hue-accent: 180;
+  /* Cyan */
+  --hue-bg: 240;
+  /* Dark Blue-Black */
+
+  --color-primary: hsl(var(--hue-primary), 100%, 70%);
+  --color-secondary: hsl(var(--hue-secondary), 100%, 60%);
+  --color-accent: hsl(var(--hue-accent), 100%, 50%);
+
+  --color-bg: hsl(var(--hue-bg), 30%, 4%);
+  --color-bg-glass: hsla(var(--hue-bg), 30%, 10%, 0.6);
+  --color-bg-glass-strong: hsla(var(--hue-bg), 30%, 8%, 0.85);
+
+  --color-text: hsl(0, 0%, 100%);
+  --color-text-muted: hsla(0, 0%, 100%, 0.7);
+
+  /* Gradients */
+  --gradient-main: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+  --gradient-glow: radial-gradient(circle at center, var(--color-primary) 0%, transparent 70%);
+
+  /* Spacing */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 4rem;
+  --space-xl: 8rem;
+
+  /* Borders */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-glow: 0 0 20px hsla(var(--hue-primary), 100%, 50%, 0.3);
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+  /* Transitions */
+  --ease-spring: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
